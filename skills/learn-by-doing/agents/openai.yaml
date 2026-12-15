@@ -1,0 +1,4 @@
+interface:
+  display_name: "五步学习陪练"
+  short_description: "用逐题追问、独立实战和错题复习，带你从理解概念到独立应用"
+  default_prompt: "用 $learn-by-doing 带我学一项技能，先问我想独立完成什么。"
